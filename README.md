@@ -26,6 +26,10 @@ The Excel workbook is the main deliverable and contains the calculations, analys
 | PivotCharts | Visual comparison and trend presentation |
 | Dashboard elements | Communicating key information |
 
+## Dashboard Preview
+
+![Excel Data Intelligence Dashboard](Screenshot%20(69).png)
+
 ## Project Workbook
 
 | File | Description |
